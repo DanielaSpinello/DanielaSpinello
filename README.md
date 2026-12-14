@@ -16,4 +16,6 @@ I work in talent and people operations, and the moment I love most is when a goo
   
   ⚡ Fun fact: I've lived in five countries and visited 35, including three months travelling around Japan
 
+  😄 Pronouns: she/her
+
   📍 Algarve, Portugal · 🌍 Italian, English, Portuguese
